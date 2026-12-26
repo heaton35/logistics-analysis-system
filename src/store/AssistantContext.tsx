@@ -366,7 +366,7 @@ export function localAnswer(q: string, scenario: any, result: any): string {
     return `运单价（吨公里价，${isSingle ? '单边载货·返程空驶里程计入' : '往返载货·去返分别计价'}）：${formula}。\n当前平均运单价约 ${num(result.avgPricePerTonKm, 3)} 元/吨公里。\n该指标用于横向比较不同线路的运价水平。`;
   }
   if (has('过路费', '高速', '减免', '通行费')) {
-    return `六轴货车通行费按 ${num(scenario.toll.ratePerKm, 3)} 元/公里 测算${scenario.toll.autoCalc ? `，高速路比例 ${num(scenario.toll.highwayRatio ?? 50, 0)}%（即单程过路费按 单边里程 × 费率 × 高速路比例 计）` : ''}。${isH2 ? '氢能车凭 ETC 在天津/山西段全额免收、宁夏段 95 折，可在「测算工作台-过路费」设减免额。' : '该能源类型暂无通行费减免政策。'}当前单趟净过路费已计入测算。`;
+    return `六轴货车通行费按 ${num(scenario.toll.ratePerKm, 3)} 元/公里 测算${scenario.toll.autoCalc ? `，高速路比例 ${num(scenario.toll.highwayRatio ?? 50, 0)}%（即单程过路费按 单边里程 × 费率 × 高速路比例 计）` : ''}。${isH2 ? '部分地区对氢能车有 ETC 通行费减免或折扣政策，可在「测算工作台-过路费」设减免额。' : '该能源类型暂无通行费减免政策。'}当前单趟净过路费已计入测算。`;
   }
   if (has('敏感', '哪个参数', '影响最大', '临界')) {
     return `参数敏感性分析请到「动态盈利模型」页：可单独调节 运输单价 / 能源枪口价 / 单边运距 / 月趟次 / 单趟运量，直观看到盈利临界点。一般能源价与运单价对利润最敏感。`;
