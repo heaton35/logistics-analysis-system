@@ -72,7 +72,7 @@ npm run build     # 产物 dist/，纯静态，任意静态托管可用
 
 ### 作者与官网
 
-**黄杰（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微
+**杰哥AI散修（[@heaton35](https://github.com/heaton35)）** · 独立 AI 应用开发者 · SIMPLEWAY 曦微
 👉 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** — 更多作品与项目案例；定制合作可邮件至 [280147440@qq.com](mailto:280147440@qq.com)
 
 ---
@@ -99,5 +99,5 @@ npm run build     # static output in dist/
 
 **License**: AGPL-3.0-or-later — derivative works and network-served versions must likewise be open-sourced under AGPL, consistent with upstream community practice. For closed-source commercial use, see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
-**Author**: Huang Jie ([@heaton35](https://github.com/heaton35)) · Independent AI App Developer · SIMPLEWAY
+**Author**: 杰哥AI散修 ([@heaton35](https://github.com/heaton35)) · Independent AI App Developer · SIMPLEWAY
 👉 **[www.simplewaycreative.com](https://www.simplewaycreative.com)** · [280147440@qq.com](mailto:280147440@qq.com)
