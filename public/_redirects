@@ -1,0 +1,4 @@
+# Cloudflare Pages SPA fallback
+# 所有未命中真实文件的请求都改写为 index.html，保证 react-router 深链刷新不 404。
+# 真实存在的静态资源（/assets/*、图片、JSON 等）会优先被直接返回，不受影响。
+/* /index.html 200

@@ -1,0 +1,16 @@
+# 依赖与构建产物
+node_modules/
+dist/
+package-lock.json   # 有意不提交：跨平台 lock 会导致 Linux 构建失败，用 npm install 按平台解析
+
+# 系统 / 构建缓存
+.DS_Store
+*.tsbuildinfo
+.vite/
+vite.config.d.ts
+*.log
+
+# 本地配置与密钥（绝不提交）
+.env
+.env.*
+*.local

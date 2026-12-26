@@ -1,0 +1,45 @@
+{
+  "name": "logistics-analysis-system",
+  "version": "2.15.0",
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "author": "SIMPLEWAY 曦微",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heaton35/logistics-analysis-system.git"
+  },
+  "homepage": "https://www.simplewaycreative.com",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "echarts-for-react": "^3.0.6",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.563.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.13.0",
+    "tdesign-icons-react": "^0.5.0",
+    "tdesign-react": "^1.12.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/uuid": "^9.0.7",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.20",
+    "less": "^4.3.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.3.2",
+    "vite": "^5.0.10"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
