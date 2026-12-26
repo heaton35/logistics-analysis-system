@@ -20,7 +20,7 @@
 
 可向我申请单独的商业授权，获得豁免 AGPL 开源义务的书面许可。
 
-**申请方式**：邮件至 [280147440@qq.com](mailto:280147440@qq.com)，标题注明「物流运营分析系统 - 商业授权咨询」，并简述使用场景、部署方式与预计规模。一般 1-2 个工作日内回复；也可通过官网 [www.simplewaycreative.com](https://www.simplewaycreative.com) 联系。
+**申请方式**：邮件至 [42292220@qq.com](mailto:42292220@qq.com)，标题注明「物流运营分析系统 - 商业授权咨询」，并简述使用场景、部署方式与预计规模。一般 1-2 个工作日内回复；也可通过官网 [www.simplewaycreative.com](https://www.simplewaycreative.com) 联系。
 
 > 说明：商业授权不改变开源版本身的 AGPL 授权；未获得书面商业许可的商用行为仍须遵守 AGPL。
 
@@ -30,4 +30,4 @@
 
 The open-source edition is licensed under AGPL-3.0-or-later. Derivative works and network-served versions must likewise be open-sourced under AGPL, with copyright, license notices and upstream credits preserved.
 
-For closed-source commercial use (private deployment, custom delivery, proprietary integration or SaaS without source disclosure), a separate commercial license is available. Contact [280147440@qq.com](mailto:280147440@qq.com) with the subject "Logistics Analysis System - Commercial License".
+For closed-source commercial use (private deployment, custom delivery, proprietary integration or SaaS without source disclosure), a separate commercial license is available. Contact [42292220@qq.com](mailto:42292220@qq.com) with the subject "Logistics Analysis System - Commercial License".
