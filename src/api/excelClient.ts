@@ -155,7 +155,7 @@ function buildScenarioSheet(wb: ExcelJS.Workbook, scenario: Scenario, sheetName:
       note: s.toll.autoCalc ? '元/趟 = 单边运距 × 六轴费率 × 高速路比例%' : '元/趟（按实测值手工填写）',
       fmt: MONEY, kind: s.toll.autoCalc ? 'calc' : 'input',
     },
-    { key: 'tollExempt', label: '过路费减免', c: s.toll.exemptionPerTrip, d: dTravel ? s.toll.exemptionPerTrip : 0, note: meta.tollExemptEligible ? '元/趟：氢能车凭 ETC，天津/山西路段全额免收，宁夏路段 95 折' : '元/趟：该能源类型暂无通行费减免政策', fmt: MONEY, kind: 'input' },
+    { key: 'tollExempt', label: '过路费减免', c: s.toll.exemptionPerTrip, d: dTravel ? s.toll.exemptionPerTrip : 0, note: meta.tollExemptEligible ? '元/趟：部分地区对氢能车有 ETC 通行费减免或折扣政策' : '元/趟：该能源类型暂无通行费减免政策', fmt: MONEY, kind: 'input' },
     { key: 'tollNet', label: '单趟净过路费', c: `=MAX(0,${C('tollGross')}-${C('tollExempt')})`, d: dTravel ? `=MAX(0,${D('tollGross')}-${D('tollExempt')})` : 0, note: '元/趟 = 单趟过路费 − 减免额', fmt: MONEY, kind: 'calc' },
     { key: 'tollMonthly', label: '月总过路费', c: `=${C('tollNet')}*${C('trips')}*${VC}*${runMul}`, d: dTravel ? `=${D('tollNet')}*${C('trips')}*${VC}` : 0, note: '元/月', fmt: MONEY, kind: 'calc' },
 
@@ -389,7 +389,7 @@ function buildNoteSheet(wb: ExcelJS.Workbook) {
     ['月能源消耗量', '月里程总量 × 百公里能耗 ÷ 100'],
     ['月能源总成本', '月能源消耗量 × 能源枪口价'],
     ['单趟过路费', '自动模式：单边运距 × 六轴货车费率 × 高速路比例%（默认 50%）；手工模式：按实测值填写'],
-    ['单趟净过路费', 'MAX(0, 单趟过路费 − 单趟减免额)。氢能车凭 ETC，天津/山西路段全额免收，宁夏路段 95 折'],
+    ['单趟净过路费', 'MAX(0, 单趟过路费 − 单趟减免额)。部分地区对氢能车有 ETC 通行费减免政策'],
     ['车辆折旧', '（购置金额 − 补贴）×（1 + 年化利率 × 分摊年限 − 残值率）÷（分摊年限 × 12）'],
     ['车头保养费', '（每 10 万公里保养费 ÷ 100000）× 月里程总量'],
     ['轮胎损耗系数', '轮胎条数 × 单条成本 × 折损系数 ÷ 单条极限里程（元/公里）'],
